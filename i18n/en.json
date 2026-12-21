@@ -4,5 +4,5 @@
 			"Dror S. [FFS]"
 		]
 	},
-	"RemoveRedlinks-desc": "Removes all redlinks from page output for certain groups"
+	"removeredlinks-desc": "Shows red links as plain text, except to exempt user groups"
 }
