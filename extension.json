@@ -7,7 +7,7 @@
 	],
 	"version": "2.1.0",
 	"url": "https://www.mediawiki.org/wiki/Extension:RemoveRedlinks",
-	"descriptionmsg": "RemoveRedlinks-desc",
+	"descriptionmsg": "removeredlinks-desc",
 	"license-name": "GPL-2.0-or-later",
 	"type": "parser",
 	"requires": {
